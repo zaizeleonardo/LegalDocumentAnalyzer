@@ -1,5 +1,3 @@
-# LegalDocumentAnalyzer
-Projeto em Python + IA para análise de documentos legais.
 # 📑 Legal Document Analyzer
 
 Um projeto em **Python + IA** para análise de documentos jurídicos e textos estruturados.  
